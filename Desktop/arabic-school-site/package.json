@@ -1,0 +1,14 @@
+{
+  "name": "arabic-school-site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo 'No dedicated build step for this static site, ensuring files are in the public folder for Firebase Hosting.'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
